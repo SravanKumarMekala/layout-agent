@@ -1,10 +1,7 @@
 import express from "express";
 import cors from "cors";
-import dotenv from "dotenv";
 import chatRoute from "./routes/chat.js";
 
-dotenv.config();
-console.log(process.env.GEMINI_API_KEY);
 
 const app = express();
 

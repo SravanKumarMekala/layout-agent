@@ -39,3 +39,11 @@ AI-powered layout transformation tool that allows users to modify design layouts
 cd client
 npm install
 npm run dev
+
+
+### Server
+
+```bash
+cd server
+npm install
+npm run dev
